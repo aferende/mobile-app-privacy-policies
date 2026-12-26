@@ -67,7 +67,8 @@
     <section id="ar">
       <h2>Camera and augmented reality</h2>
       <p>You can choose an image or PDF with the Android file picker or photograph a floor plan using a camera app. Wi-Fi Signal Map uses a temporary copy during import and saves the processed image in the project. Your chosen file or camera app may keep its own copies.</p>
-      <p>On compatible devices you can download the augmented reality module. Google Play processes device metadata and the app version to deliver and update the module. <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a> (ARCore) uses the camera and sensors to find the floor and track movement. The app can save measurement points without recording AR camera frames. Cloud Anchors and Geospatial are disabled.</p>
+      <p>If you import Wi-Fi readings from a CSV file, the app reads the document you select and shows a preview. Only after you confirm does it save a new project with the points, readings and available timestamps. It replaces radio identifiers with local codes. The original file stays in the location you selected.</p>
+      <p>On compatible devices you can download the augmented reality module. When you request it, the app may contact Google Play before asking for camera access. Google Play processes device metadata and the app version to deliver and update the module. <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a> (ARCore) uses the camera and sensors to find the floor and track movement. The app can save measurement points without recording AR camera frames. Cloud Anchors and Geospatial are disabled.</p>
       <p>When you use ARCore, Google collects feature usage, performance and diagnostic data, along with Google account identifiers if you’re signed in or device identifiers otherwise. Google stores these data for analytics and to operate and improve the service under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. You can use the two-dimensional map without AR.</p>
     </section>
     <section id="tests">
@@ -85,7 +86,7 @@
     </section>
     <section id="files">
       <h2>Exports and backups</h2>
-      <p>You choose where to save each file. The service you select, including a cloud provider, may receive a copy. The app does not encrypt ordinary reports. In supported formats, you can choose whether to include a floor plan, names and notes. The measurement points alone can reveal the layout of a building.</p>
+      <p>You choose where to save each file. The service you select, including a cloud provider, may receive a copy. The app does not encrypt ordinary reports. In supported formats, you can choose whether to include a floor plan, names and notes. The measurement points alone can reveal the layout of a building. The observation CSV, the JSON file and the data embedded in the HTML report can contain pseudonymous radio identifiers, relative positions and timestamps even if you omit names, notes and the floor plan. Recipients could link readings together. Check the contents before sharing.</p>
       <p><strong>A KML file can reveal your home address.</strong> It includes route coordinates after you confirm. You can trim the ends of the route before exporting or use the route CSV, which omits latitude and longitude. Trimming affects the export and leaves the original route in the app.</p>
       <p>Project backups may include images, readings and notes. The app encrypts them with a passphrase you choose. Keep it separately because the developer cannot recover it.</p>
     </section>
