@@ -44,7 +44,7 @@
   </header>
   <main>
     <h1>Privacy policy</h1>
-    <p class="meta">Wi-Fi Signal Map for Android · Updated <time datetime="2026-12-26">December 26, 2026</time></p>
+    <p class="meta">Wi-Fi Signal Map for Android · Updated <time datetime="2026-12-27">December 27, 2026</time></p>
     <p class="lead">Wi-Fi Signal Map works without an account. Floor plans, surveys and routes stay on your device unless you choose to export them. The developer does not automatically receive a copy of your projects.</p>
     <p>Some features communicate with external services. Even with banners turned off, the app may contact Google at startup to check which privacy options to show you.</p>
     <p>The developer and privacy contact is <strong>Andrea Ferendeles</strong>. For requests about your data, email <a href="mailto:aferende@gmail.com">aferende@gmail.com</a>.</p>
@@ -66,6 +66,7 @@
     </section>
     <section id="ar">
       <h2>Camera and augmented reality</h2>
+      <p>To identify a device you can take a picture, select an image or enter the details yourself. Text recognition runs on your device. The app keeps the details you confirm and, if you choose, a reviewed thumbnail. You can remove the photo without deleting the device entry. Crop or mask passwords, QR codes and serial numbers before saving an image. Automated detection can miss them.</p>
       <p>You can choose an image or PDF with the Android file picker or photograph a floor plan using a camera app. Wi-Fi Signal Map uses a temporary copy during import and saves the processed image in the project. Your chosen file or camera app may keep its own copies.</p>
       <p>If you import Wi-Fi readings from a CSV file, the app reads the document you select and shows a preview. Only after you confirm does it save a new project with the points, readings and available timestamps. It replaces radio identifiers with local codes. The original file stays in the location you selected.</p>
       <p>On compatible devices you can download the augmented reality module. When you request it, the app may contact Google Play before asking for camera access. Google Play processes device metadata and the app version to deliver and update the module. <a href="https://play.google.com/store/apps/details?id=com.google.ar.core">Google Play Services for AR</a> (ARCore) uses the camera and sensors to find the floor and track movement. The app can save measurement points without recording AR camera frames. Cloud Anchors and Geospatial are disabled.</p>
@@ -86,9 +87,11 @@
     </section>
     <section id="files">
       <h2>Exports and backups</h2>
+      <p><strong>AI reports from version 1.0.5.</strong> By default, PDF, HTML and JSON include the floor’s survey history and, when available, the original floor plan, names, notes and reviewed device thumbnails. Check the preview. In Details and privacy you can exclude those details, crop the sheet and mask areas. Copy prompt places only the instructions on the clipboard. The app creates reports locally. If you send a file to an AI service or another person, that recipient receives the content you included and handles it under their own terms.</p>
+      <p><strong>Support.</strong> You can open a draft in your email app. Two separate options let you include technical diagnostics or a simplified map. Both are off by default. The map leaves out the original background, photos, names and notes but may reveal your home layout. Only if you send the email does the developer receive your address, message and any attachments to handle your request. Temporary copies prepared for sharing are removed the next time you open reports or support after 24 hours.</p>
       <p>You choose where to save each file. The service you select, including a cloud provider, may receive a copy. The app does not encrypt ordinary reports. In supported formats, you can choose whether to include a floor plan, names and notes. The measurement points alone can reveal the layout of a building. The observation CSV, the JSON file and the data embedded in the HTML report can contain pseudonymous radio identifiers, relative positions and timestamps even if you omit names, notes and the floor plan. Recipients could link readings together. Check the contents before sharing.</p>
       <p><strong>A KML file can reveal your home address.</strong> It includes route coordinates after you confirm. You can trim the ends of the route before exporting or use the route CSV, which omits latitude and longitude. Trimming affects the export and leaves the original route in the app.</p>
-      <p>Project backups may include images, readings and notes. The app encrypts them with a passphrase you choose. Keep it separately because the developer cannot recover it.</p>
+      <p>In Tools you can back up one home or create a full backup. A full backup also includes archived homes, saved images and photos, measurements, routes with coordinates, diagnostic history and preferences. Restoring a backup creates copies of homes. It does not transfer keys, operating system permissions or advertising consent. The app encrypts them with a passphrase you choose. Keep it separately because the developer cannot recover it.</p>
     </section>
     <section id="delete">
       <h2>How long data stays and how to delete it</h2>
